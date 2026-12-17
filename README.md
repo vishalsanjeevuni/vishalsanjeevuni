@@ -29,7 +29,7 @@ I build and run data pipelines and data models in SQL and Python on Azure and AW
 ## Currently
 - Senior Data Engineer at UNICEF Canada, building data integrations and Power BI dashboards for fundraising and marketing teams
 - Studying for the Azure Databricks Data Engineer Associate exam (DP-750)
-- Pursuing M.S. in Artificial Intelligence @ Udacity Institute of AI & Technology
+- Pursuing M.S. in Artificial Intelligence @ Woolf University
 
 ## Connect
 [Website](https://vishalsanjeevuni.com) · [LinkedIn](https://www.linkedin.com/in/vishal-sanjeevuni)
