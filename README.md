@@ -1,6 +1,6 @@
 # Hi, I'm Vishal 👋
 
-📍 Toronto | 🔧 Senior Data Engineer | 🎓 M.S. AI (2027)
+📍 Toronto | 🔧 Senior Data Engineer | 🎓 M.S. AI (2027) | 🌐 [vishalsanjeevuni.com](https://vishalsanjeevuni.com)
 
 I build and run data pipelines and data models in SQL and Python on Azure and AWS. At UNICEF Canada I work on the integrations between the CRM, the marketing platform and the data warehouse. Previously, in financial services, I trained a record-matching model and built the application around it.
 
@@ -32,4 +32,4 @@ I build and run data pipelines and data models in SQL and Python on Azure and AW
 - Pursuing M.S. in Artificial Intelligence @ Udacity Institute of AI & Technology
 
 ## Connect
-[LinkedIn](https://www.linkedin.com/in/vishal-sanjeevuni)
+[Website](https://vishalsanjeevuni.com) · [LinkedIn](https://www.linkedin.com/in/vishal-sanjeevuni)
