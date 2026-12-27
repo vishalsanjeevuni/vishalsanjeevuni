@@ -2,7 +2,7 @@
 
 📍 Toronto | 🔧 Senior Data Engineer | 🌐 [vishalsanjeevuni.com](https://vishalsanjeevuni.com)
 
-I build and run data pipelines and data models in SQL and Python on Azure and AWS. At UNICEF Canada I work on the integrations between the CRM, the marketing platform and the data warehouse. Previously, in financial services, I trained a record-matching model and built the application around it.
+At UNICEF Canada, I build Python and SQL pipelines for fundraising and finance. I’ve also prototyped a record-matching pipeline in Databricks. At Kingsdale Advisors, I used PySpark in Databricks notebooks and built a [shareholder matching app](https://vishalsanjeevuni.com/projects/entity-resolution) that reduced manual list preparation by about 80%.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
@@ -22,13 +22,15 @@ I build and run data pipelines and data models in SQL and Python on Azure and AW
 - dbt transformations with data quality tests, containerized with Docker, deployed to AWS Fargate
 - Unit tests with pytest
 
-**Coinflow**: Full-stack personal finance app _(Private)_
-- FastAPI + React + SQLAlchemy with bank-specific CSV transformers for 4 Canadian institutions
-- AI-powered categorization, MD5 deduplication, and pre-computed analytics for O(1) dashboard queries
+**[Coinflow](https://vishalsanjeevuni.com/projects/coinflow)** — Personal finance app with a public demo and private source code
+
+- Built bank statement importers with Python, FastAPI and PostgreSQL to standardize transactions, detect duplicates and reconcile totals.
+- Added a Next.js review step for AI-suggested categories before transactions enter the ledger.
+- Precomputed spending summaries so the dashboard can read totals without recalculating them from individual transactions.
 
 ## Currently
-- Senior Data Engineer at UNICEF Canada, building data integrations and Power BI dashboards for fundraising and marketing teams
-- Studying for the Azure Databricks Data Engineer Associate exam (DP-750)
+
+I’m preparing for Microsoft’s Azure Databricks Data Engineer Associate exam (DP-750).
 
 ## Connect
 [Website](https://vishalsanjeevuni.com) · [LinkedIn](https://www.linkedin.com/in/vishal-sanjeevuni)
